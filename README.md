@@ -1,2 +1,2 @@
 # cli-daw
-A CLI-driven digital audio workstation (DAW) for use with LLM agents.
+A python-based, CLI-driven digital audio workstation (DAW) for use with LLM agents.
